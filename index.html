@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+<link rel="icon" href="./assets/logo.png">
+<link rel="stylesheet" href="style.css">
+
+<title>Spotify - Web Player: Music for everyone</title>
+</head>
+
+<body>
+
+<div class="main">
+
+  <!-- ================= SIDEBAR ================= -->
+  <div class="sidebar">
+
+    <!-- Nav -->
+    <div class="nav">
+      <div class="nav-option active">
+        <i class="fa-solid fa-house"></i>
+        <a href="#">Home</a>
+      </div>
+
+      <div class="nav-option">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <a href="#">Search</a>
+      </div>
+    </div>
+
+    <!-- Library -->
+    <div class="library">
+
+      <div class="options">
+        <div class="lib-option nav-option">
+          <img src="./assets/library_icon.png" alt="Library Icon">
+          <a href="#">Your Library</a>
+        </div>
+
+        <div class="icons">
+          <i class="fa-solid fa-plus"></i>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+
+      <!-- Boxes -->
+      <div class="boxes">
+
+        <div class="box">
+          <p class="box-p1">Create your first playlist</p>
+          <p class="box-p2">It's easy, we'll help you</p>
+          <button class="badge">Create playlist</button>
+        </div>
+
+        <div class="box">
+          <p class="box-p1">Let's find some podcasts to follow</p>
+          <p class="box-p2">We'll keep you updated on new episodes</p>
+          <button class="badge">Browse podcasts</button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <div class="main-content">
+
+    <!-- Sticky top navbar -->
+    <div class="sticky-nav">
+
+      <div class="sticky-nav-icons">
+        <img src="./assets/backward_icon.png" alt="Back">
+        <img src="./assets/forward_icon.png" alt="Forward" class="hide">
+      </div>
+
+      <div class="sticky-nav-options">
+        <button class="badge dark-badge hide">Explore Premium</button>
+        <button class="badge dark-badge">
+          <i class="fa-regular fa-circle-down"></i>
+          Install App
+        </button>
+        <i class="fa-regular fa-user nav-user"></i>
+      </div>
+
+    </div>
+
+    <!-- Cards -->
+    <h2 class="section-title">Recently Played</h2>
+    <div class="cards-container">
+
+      <div class="card">
+        <img src="./assets/card1img.jpeg" alt="card">
+        <p class="card-title">Top 50 Global</p>
+        <p class="card-info">Your daily update of the most played tracks...</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card2img.jpeg" alt="card">
+        <p class="card-title">Trending India</p>
+        <p class="card-info">The hottest tracks right now.</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card3img.jpeg" alt="card">
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-info">A mix of your favorite songs.</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card4img.jpeg" alt="card">
+        <p class="card-title">Chill Vibes</p>
+        <p class="card-info">Relax and enjoy the music.</p>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">Made For You</h2>
+    <div class="cards-container">
+
+      <div class="card">
+        <img src="./assets/card5img.jpeg" alt="card">
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-info">Songs you'll love, updated daily.</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card6img.jpeg" alt="card">
+        <p class="card-title">Workout Hits</p>
+        <p class="card-info">Boost your energy with powerful beats.</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card1img.jpeg" alt="card">
+        <p class="card-title">Focus Flow</p>
+        <p class="card-info">Stay productive with these tracks.</p>
+      </div>
+
+      <div class="card">
+        <img src="./assets/card2img.jpeg" alt="card">
+        <p class="card-title">Romantic</p>
+        <p class="card-info">Feel the love in every song.</p>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <div class="line"></div>
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- ================= MUSIC PLAYER ================= -->
+<div class="music-player">
+
+  <div class="album">
+    <img src="./assets/card1img.jpeg" alt="song">
+    <div class="song-info">
+      <p class="song-name">Top 50 Global</p>
+      <p class="song-artist">Spotify</p>
+    </div>
+    <div class="album-icons">
+      <i class="fa-regular fa-heart"></i>
+      <i class="fa-solid fa-tv"></i>
+    </div>
+  </div>
+
+  <div class="player">
+    <div class="player-controls">
+      <img src="./assets/player_icon1.png" alt="shuffle" class="player-control-icon">
+      <img src="./assets/player_icon2.png" alt="prev" class="player-control-icon">
+      <img src="./assets/player_icon3.png" alt="play" class="player-control-icon play-btn">
+      <img src="./assets/player_icon4.png" alt="next" class="player-control-icon">
+      <img src="./assets/player_icon5.png" alt="repeat" class="player-control-icon">
+    </div>
+
+    <div class="playback-bar">
+      <span class="curr-time">0:00</span>
+      <input type="range" min="0" max="100" value="25" class="progress-bar">
+      <span class="tot-time">3:45</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <i class="fa-solid fa-list"></i>
+    <i class="fa-solid fa-computer"></i>
+    <i class="fa-solid fa-volume-high"></i>
+    <input type="range" min="0" max="100" value="60" class="volume-bar">
+  </div>
+
+</div>
+
+</body>
+</html>
+
